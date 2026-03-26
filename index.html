@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISP Internet - Conexión de Alta Velocidad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🌐 ISP Internet Company</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#offerings">Ofertas</a></li>
+                    <li><a href="#pricing">Precios</a></li>
+                    <li><a href="#support">Soporte</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Internet de Alta Velocidad para Tu Hogar y Negocio</h2>
+            <p>Conexión rápida, confiable y segura disponible 24/7</p>
+            <button class="btn" onclick="scrollToSection('pricing')">Ver Planes</button>
+        </div>
+    </section>
+
+    <!-- Offerings Section -->
+    <section id="offerings" class="offerings">
+        <div class="container">
+            <h2>Nuestras Ofertas Especiales</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h3>🎁 Promoción Especial</h3>
+                    <p>Primer mes <strong>50% de descuento</strong> en cualquier plan</p>
+                </div>
+                <div class="offer-card">
+                    <h3>📱 WiFi Gratis</h3>
+                    <p>Router WiFi 6 incluido en todos los planes</p>
+                </div>
+                <div class="offer-card">
+                    <h3>💳 Sin Contrato</h3>
+                    <p>Cancelar cuando quieras, sin penalidades</p>
+                </div>
+                <div class="offer-card">
+                    <h3>⚡ Instalación Gratuita</h3>
+                    <p>Instalación profesional sin costo adicional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Table Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Tabla de Precios</h2>
+            <p class="subtitle">Elige el plan que mejor se adapte a tus necesidades</p>
+            <table class="pricing-table">
+                <thead>
+                    <tr>
+                        <th>Plan</th>
+                        <th>Velocidad</th>
+                        <th>Descarga</th>
+                        <th>Precio Mensual</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Plan Básico</strong></td>
+                        <td>25 Mbps</td>
+                        <td>Hasta 300 GB</td>
+                        <td><span class="price">$29.99</span></td>
+                        <td><button class="btn-small" onclick="selectPlan('Basic')">Seleccionar</button></td>
+                    </tr>
+                    <tr class="highlight">
+                        <td><strong>Plan Estándar</strong></td>
+                        <td>100 Mbps</td>
+                        <td>Hasta 1 TB</td>
+                        <td><span class="price">$49.99</span></td>
+                        <td><button class="btn-small" onclick="selectPlan('Standard')">Seleccionar</button></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Plan Premium</strong></td>
+                        <td>1 Gbps</td>
+                        <td>Ilimitado</td>
+                        <td><span class="price">$79.99</span></td>
+                        <td><button class="btn-small" onclick="selectPlan('Premium')">Seleccionar</button></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Plan Empresarial</strong></td>
+                        <td>10 Gbps</td>
+                        <td>Ilimitado</td>
+                        <td><span class="price">$199.99</span></td>
+                        <td><button class="btn-small" onclick="selectPlan('Enterprise')">Seleccionar</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="support">
+        <div class="container">
+            <h2>Centro de Soporte</h2>
+            <div class="support-grid">
+                <div class="support-card">
+                    <h3>📞 Soporte Telefónico</h3>
+                    <p>Disponible 24/7</p>
+                    <p class="contact-info">1-800-ISP-1234</p>
+                </div>
+                <div class="support-card">
+                    <h3>💬 Chat en Vivo</h3>
+                    <p>Respuestas inmediatas</p>
+                    <p class="contact-info">Chat disponible en el sitio</p>
+                </div>
+                <div class="support-card">
+                    <h3>📧 Email</h3>
+                    <p>Respuesta en 24 horas</p>
+                    <p class="contact-info">support@isp.com</p>
+                </div>
+                <div class="support-card">
+                    <h3>❓ FAQ</h3>
+                    <p>Respuestas a preguntas frecuentes</p>
+                    <p class="contact-info">Ver sección de ayuda</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Teléfono:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+            <div id="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ISP Internet Company. Todos los derechos reservados.</p>
+            <p>Dirección: 123 Internet Street, Tech City, TC 12345</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
